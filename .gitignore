@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+logs/
+target/
+*.duckdb
+*.duckdb.wal
+.user.yml
