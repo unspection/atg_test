@@ -1,0 +1,14 @@
+version: 2
+
+#checks that its IDs are unique and non-null and that every row has a primary type
+models:
+  - name: pokemon_details
+    description: "One row per Pokémon loaded from PokéAPI."
+    columns:
+      - name: pokemon_id
+        data_tests:
+          - not_null
+          - unique
+      - name: primary_type
+        data_tests:
+          - not_null
