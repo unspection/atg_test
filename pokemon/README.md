@@ -17,14 +17,14 @@ With Docker running, build the image from the repository root:
 docker build -t pokemon-pipeline ./pokemon
 ```
 
-Run the full pipeline:
+Start a container from that image:
 
 ```bash
 docker run --rm pokemon-pipeline
 ```
-
-The counts print to the terminal. Docker removes the container when it exits
-and keeps the image for future runs.
+The container runs run_pipeline.sh automatically, creates a fresh DuckDB database inside the container, 
+and prints the counts to the terminal. Docker removes the container and its database when the run ends. 
+The image stays available for future runs.
 
 ## Run locally with Python
 
