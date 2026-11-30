@@ -1,6 +1,6 @@
 # Pokémon type analysis
 
-This project fetches Pokémon IDs 1–20 from PokéAPI and stores the raw JSON in a local DuckDB database. dbt builds four views that show how type counts change when secondary types are included.
+This project fetches Pokémon IDs 1–20 from PokéAPI and stores the raw JSON in a local DuckDB database. This project fetches Pokémon IDs 1–20 from PokéAPI and stores the raw JSON in a local DuckDB database. dbt builds four views that show how type counts change when secondary types are included.
 
 ## Findings
 
