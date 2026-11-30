@@ -4,9 +4,14 @@ This project fetches Pokémon IDs 1–20 from PokéAPI and stores the raw JSON i
 
 ## Findings
 
-Bug was the most common primary type, with 6 of 20 Pokémon. Normal followed with 5, and Fire, Grass, and Water each had 3.
+- Bug was the most common primary type, with 6 of 20 Pokémon 
+- Normal followed with 5
+- Fire, Grass, Water each had 3
 
-When both type slots were counted, Poison tied with Bug at 6 Pokémon, and Flying tied with Normal at 5. Poison and Flying appeared only as secondary types in this sample.
+When both type slots were counted: 
+- Poison tied with Bug at 6 Pokémon
+- Flying tied with Normal at 5
+- Poison and Flying appeared only as secondary types in this sample
 
 Each Pokémon counts once per type it has, so the all-slots counts add up to more than 20.
 
