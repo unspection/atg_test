@@ -12,6 +12,14 @@ Each Pokémon counts once per type it has, so the all-slots counts add up to mor
 
 ## dbt transformations
 
+```text
+raw_pokemon (loaded by ingest.py)
+├── pokemon_details
+│   └── pokemon_by_type
+└── pokemon_types
+    └── pokemon_type_comparison
+```
+
 - `pokemon_details` extracts the ID, name, and primary type for each Pokémon. `pokemon_by_type` uses it to count Pokémon by primary type.
 - `pokemon_types` expands the JSON types array into one row per Pokémon per type. `pokemon_type_comparison` uses it to compare primary-only counts with counts across both type slots.
 
